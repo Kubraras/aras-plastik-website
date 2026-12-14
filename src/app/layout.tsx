@@ -14,6 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: { type: "website", siteName: "Aras Plastik", locale: "tr_TR" },
     twitter: { card: "summary_large_image" },
     robots: { index: true, follow: true },
+    verification: { google: "Q_TuPV_UwUKRMdnxoRjwCVLEhLaO7dC6mhGQEdqU2B0" },
   };
 }
 
