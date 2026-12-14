@@ -259,6 +259,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 /* Location anchor and private customer replies. */
+.contact-form-column { display: grid; align-content: start; gap: 14px; }
+.contact-whatsapp-button { justify-self: start; }
 .contact-location-card { scroll-margin-top: 112px; margin-top: 28px; padding: 22px; border: 1px solid #dfe7e8; background: #fff; }
 .contact-location-heading { display: flex; align-items: center; gap: 10px; color: #315d6b; }
 .contact-location-heading h3 { margin: 0; color: var(--ink); font-size: 15px; font-weight: 500; }
