@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Box, Check, CircleDot, Ruler } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Box, Check, CircleDot, MessageCircle, Ruler } from "lucide-react";
 import { HeroArtwork } from "@/components/hero-artwork";
 import { ProductCard } from "@/components/product-card";
 import { copy, isLocale, localizedPath, type Locale } from "@/lib/i18n";
@@ -47,6 +47,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <h1 className="home-hero-title">{typeof heroTitle === "string" && heroTitle ? locale === "tr" ? heroTitle.toLocaleUpperCase("tr-TR") : heroTitle : locale === "tr" ? DEFAULT_HOME_HERO_TITLE_TR.toLocaleUpperCase("tr-TR") : <>A clear starting point for your <em>product needs.</em></>}</h1>
           <p>{locale === "tr" ? ((typeof heroDescription === "string" && heroDescription) || shortDescription || text.heroText).toLocaleUpperCase("tr-TR") : (typeof heroDescription === "string" && heroDescription) || shortDescription || text.heroText}</p>
           <div className="hero-actions">
+            <a href="https://wa.me/905363548037" target="_blank" rel="noopener noreferrer" className="button-whatsapp"><MessageCircle size={19} />{locale === "tr" ? "WhatsApp ile yazın" : "Chat on WhatsApp"}<ArrowUpRight size={16} /></a>
             <Link href={localizedPath("/products", locale)} className="button-primary">{text.discover}<ArrowUpRight size={16} /></Link>
             <Link href={localizedPath("/contact", locale)} className="button-secondary">{text.contactUs}<ArrowRight size={15} /></Link>
           </div>
