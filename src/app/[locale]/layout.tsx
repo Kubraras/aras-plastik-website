@@ -4,7 +4,6 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { getSiteSettings } from "@/lib/data";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { WhatsAppFloat } from "@/components/whatsapp-float";
 
 export async function generateStaticParams() { return [{ locale: "tr" }, { locale: "en" }]; }
 
@@ -19,5 +18,5 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
   if (!isLocale(value)) notFound();
   const locale: Locale = value;
   const settings = await getSiteSettings();
-  return <div lang={locale}><SiteHeader locale={locale} settings={settings} /><main>{children}</main><SiteFooter locale={locale} settings={settings} /><WhatsAppFloat phone="05363548037" label={locale === "tr" ? "WhatsApp ile yazın" : "Message us on WhatsApp"} /></div>;
+  return <div lang={locale}><SiteHeader locale={locale} settings={settings} /><main>{children}</main><SiteFooter locale={locale} settings={settings} /></div>;
 }
