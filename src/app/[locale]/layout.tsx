@@ -19,5 +19,5 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
   if (!isLocale(value)) notFound();
   const locale: Locale = value;
   const settings = await getSiteSettings();
-  return <div lang={locale}><SiteHeader locale={locale} settings={settings} /><main>{children}</main><SiteFooter locale={locale} settings={settings} /><WhatsAppFloat phone={settings.whatsapp} label={locale === "tr" ? "WhatsApp ile yazın" : "Message us on WhatsApp"} /></div>;
+  return <div lang={locale}><SiteHeader locale={locale} settings={settings} /><main>{children}</main><SiteFooter locale={locale} settings={settings} /><WhatsAppFloat phone="05363548037" label={locale === "tr" ? "WhatsApp ile yazın" : "Message us on WhatsApp"} /></div>;
 }
